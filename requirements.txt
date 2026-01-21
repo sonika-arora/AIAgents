@@ -1,0 +1,35 @@
+# Core dependencies for Chapter 2 - ReAct Pattern with MCP
+
+# LangChain and LangGraph
+langchain>=0.3.0
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# MCP (Model Context Protocol)
+mcp>=1.0.0
+langchain-mcp-adapters>=0.1.0
+
+# LLM Providers - Install based on your choice:
+
+# FREE OPTIONS (Recommended for getting started):
+# Ollama - Completely free, runs locally, no API key needed
+# Install Ollama: https://ollama.com/
+# No Python package needed, uses langchain-community
+
+# Google Gemini - Free tier (60 requests/minute)
+langchain-google-genai>=2.0.0
+
+# Groq - Free tier with fast inference
+langchain-groq>=0.1.0
+
+# PAID OPTIONS (Higher quality, but costs money):
+# OpenAI - Paid (new users get some free credits)
+langchain-openai>=0.2.0
+
+# Anthropic Claude - Paid (high quality)
+langchain-anthropic>=0.3.0
+anthropic>=0.39.0
+
+# Utilities
+python-dotenv>=1.0.0
